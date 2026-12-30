@@ -1,6 +1,14 @@
 # Changelog
 
-## Unreleased — v0.2.0 candidate
+## Unreleased — mechanical design v0.14
+
+- Approved four-style CAD design baseline, with a common 6U equipment interface and independently supported UPS bay.
+- Unique tier-specific side panels and full-depth side covers; continuous lower power grille without separate hatch pieces.
+- Document modeled envelopes and limited digital geometry screens; no physical fabrication or qualification claim.
+- Update UPS reference to CyberPower CP685AVRG and reconcile the planning BOM at manufacturer MSRP.
+- Retain the original v0.1.0 released artifacts; native CAD remains private pending qualification.
+
+## Unreleased — v0.2.0 software candidate
 
 - Portable host-side telemetry core and regression tests; no board flash or sensor qualification.
 - Public release allowlist and read-only CI validation; retain the original design artifacts.

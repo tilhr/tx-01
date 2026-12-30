@@ -14,11 +14,13 @@ class PublicGateTests(unittest.TestCase):
         self.files = {
             "BOM.csv": "id,item,quantity,planning_usd,notes\n01,part,1,12.34,planning\nTOTAL,,,12.34,\n",
             "README.md": "[BOM](BOM.csv)\n",
+            "docs/tx01-v014-styles.jpg": b"mock v0.14 visualization bytes",
             "TX-01-concept.jpg": b"mock image bytes",
             "TX-01-public-design.pdf": b"mock archival document",
         }
         for name, body in self.files.items():
             p = self.root / name
+            p.parent.mkdir(parents=True, exist_ok=True)
             p.write_bytes(body if isinstance(body,bytes) else body.encode())
         self.paths = set(self.files) | {gate.MANIFEST}
         self.manifest(self.paths)
@@ -51,6 +53,11 @@ class PublicGateTests(unittest.TestCase):
 
     def test_binary_tamper(self):
         (self.root/"TX-01-concept.jpg").write_bytes(b"tampered")
+        with self.assertRaisesRegex(ValueError,"artifact changed"):
+            self.validate()
+
+    def test_new_visualization_tamper(self):
+        (self.root/"docs/tx01-v014-styles.jpg").write_bytes(b"tampered")
         with self.assertRaisesRegex(ValueError,"artifact changed"):
             self.validate()
 

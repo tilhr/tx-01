@@ -1,6 +1,6 @@
 id,item,quantity,planning_usd,notes
 01,Lenovo ThinkCentre M90q Gen 3 Tiny,1,300.00,Preferred i5-12500T 35W; 16GB DDR5 / 512GB NVMe; genuine adapter; exact MTM and AMT pending; target $300-350; 32GB upgrade excluded
-02,APC BE600M1,1,84.00,External UPS; independent base
+02,CyberPower CP685AVRG,1,114.95,Manufacturer MSRP allowance; independently supported lower bay; 685 VA / 390 W; fit and runtime pending
 03,TP-Link TL-SG105,1,18.00,Five-port gigabit switch
 04,Waveshare ESP32-S3 Touch LCD 2.8,1,35.99,Display instrument
 05,ESP32-S3 N16R8 with terminal carriers,2,21.99,AIR and LINK instruments
@@ -9,6 +9,6 @@ id,item,quantity,planning_usd,notes
 08,Anker PowerPort 4 40W,1,22.00,UPS-backed USB power
 09,USB and Ethernet cables,lot,20.00,Planning allowance
 10,PETG and finish,lot,28.00,Actual slicing mass pending
-11,Rigid base and frame hardware,lot,30.00,Actual fasteners and rails pending
+11,Printed base and frame hardware,lot,30.00,Existing fasteners and inserts subject to inventory and qualification; no new metal assumed
 12,Tax shipping and contingency,lot,40.00,Allowance
-TOTAL,,,631.97,Planning only; excludes optional spares and future upgrades
+TOTAL,,,662.92,Planning only; excludes optional fans spares and future upgrades

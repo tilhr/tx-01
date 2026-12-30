@@ -19,6 +19,7 @@ SECRET_PATTERNS = (
     re.compile(r"(?i)\b(?:password|api[_-]?key|access[_-]?token|client[_-]?secret)\s*[:=]\s*['\"][^'\"]{12,}['\"]"),
 )
 BINARY = {
+    "docs/tx01-v014-styles.jpg": "2ba3bf7212f0db3f38098b028ea414aed2d11f4efc057fd022f6e2c0a1d89a41",
     "TX-01-concept.jpg": "63d228d4c182aaf6ba28db85f503d9e802899b1fd905a3837377c7a726f3ce6c",
     "TX-01-public-design.pdf": "8aeb4bb64eaf4b80e4e170d908797db074ed0d1075458ead5832bb1a09ba7a9c",
 }
@@ -82,7 +83,7 @@ def validate(root, paths=None, verify_tag=True):
         payload = p.read_bytes()
         digest[path] = hashlib.sha256(payload).hexdigest()
         if path in BINARY:
-            require(digest[path] == BINARY[path], f"pinned v0.1.0 artifact changed: {path}")
+            require(digest[path] == BINARY[path], f"pinned public artifact changed: {path}")
             continue
         require(p.suffix in ALLOWED_TEXT or p.name == ".gitignore", f"unapproved file type: {path}")
         text = payload.decode("utf-8")
