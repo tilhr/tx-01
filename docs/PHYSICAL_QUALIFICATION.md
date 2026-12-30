@@ -16,6 +16,14 @@ The staged option defers the LCD, ESP32 boards/carriers, jumpers, sensors and ch
 
 The [Lenovo M90q Gen 3 specification](https://psref.lenovo.com/Product/ThinkCentre/ThinkCentre_M90q_Gen_3) lists vPro Enterprise and non-vPro configurations. Obtain the exact machine type/model and verify i5-12500T, 16 GB, 512 GB NVMe, approved adapter, BIOS administration access, AMT configuration and returns. The model family or CPU alone does not establish AMT. [Intel AMT](https://www.intel.com/content/www/us/en/docs/active-management-technology/developer-guide/2021/getting-started-with-intel-active-management.html) is OS-independent on properly configured, powered/networked hardware; Wake-on-LAN alone is not equivalent.
 
+### Compute selection record
+
+Preferred (approved design selection, not a purchase): M90q Gen 3 Tiny, i5-12500T, 16 GB DDR5, 512 GB NVMe, genuine adapter. The T-series processor has 35 W processor base power; this is not measured system consumption. The 65 W i5-12500 is a conditional alternate only after thermal and UPS load qualification. Target 32 GB RAM when workload sizing justifies it; retain the second NVMe slot for additional storage where supported. No GPU upgrade is required for the recovery mission.
+
+Target complete-unit price: $300–350. With all other allowances unchanged, the full plan is $631.97–681.97 and the staged plan is $520–570 ($492–542 if existing filament is verified and reused). RAM/storage upgrades are additional; no purchase or delivery is asserted. Do not sacrifice the UPS or backup validation to meet a nominal price cap. If $500 remains a hard ceiling, select the lower-priced complete unit or defer optional instrumentation rather than remove recovery protections.
+
+Recovery priority: Ubuntu Server, essential containerized services, independent management and verified backups before production; experimental compute later. Validate boot after power loss, private out-of-band access, isolated restore with the primary unavailable and a real representative service operation; no production identity or routing is activated before operator review.
+
 ## Mechanical interfaces
 
 Manufacturer/planning dimensions, not delivered measurements.
