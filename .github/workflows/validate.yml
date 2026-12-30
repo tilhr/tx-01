@@ -1,0 +1,30 @@
+name: TX-01 validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tx01-validation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out exact revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Audit tracked public files and v0.1.0 release
+        run: python3 scripts/check_public.py
+      - name: Release validator regression tests
+        run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
+      - name: Compile and test host telemetry core
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Wpedantic -Werror firmware/tests/test_core.cpp -o /tmp/tx01-core-test
+          /tmp/tx01-core-test

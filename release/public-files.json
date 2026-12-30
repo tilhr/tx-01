@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "paths": [
+    ".github/workflows/validate.yml",
+    "ACCEPTANCE.md",
+    "BOM.csv",
+    "CHANGELOG.md",
+    "README.md",
+    "SECURITY.md",
+    "TELEMETRY.md",
+    "TX-01-concept.jpg",
+    "TX-01-public-design.pdf",
+    "docs/PHYSICAL_QUALIFICATION.md",
+    "firmware/README.md",
+    "firmware/core/producer.hpp",
+    "firmware/core/telemetry.hpp",
+    "firmware/tests/test_core.cpp",
+    "release/RELEASE-GATES.md",
+    "release/public-files.json",
+    "scripts/check_public.py",
+    "scripts/test_public.py"
+  ]
+}

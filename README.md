@@ -6,7 +6,7 @@
 
 *Design visualization only. Screen values are illustrative, not measurements. The UPS must sit on its own independently supported base; the render does not establish clearances, structural capacity or manufacturer dimensions.*
 
-**Status:** v0.1.0 design preview · December 2026 · not fabricated or commissioned
+**Status:** v0.1.0 published design preview · v0.2.0 unreleased software prototype · not fabricated or commissioned
 
 TX-01 explores how a small, low-power compute node can be paired with independent environmental and service-health instruments. It is a Barndoor Labs project focused on reproducible engineering: the hardware and software must be testable separately, and operational claims must follow evidence rather than appearance.
 
@@ -36,7 +36,7 @@ See the [engineering packet](TX-01-public-design.pdf), [BOM](BOM.csv), [instrume
 
 ## Fabrication and software
 
-The 6U layout is a design envelope, not production CAD. Exact rail, tray, board, connector and airflow measurements are required before final print geometry is released. No firmware binaries are published yet: the telemetry document defines a proposed interface for implementation and a testable stale-data contract.
+The 6U layout is a design envelope, not production CAD. Exact rail, tray, board, connector and airflow measurements are required before final print geometry is released. No firmware binaries are published yet. The candidate adds host-tested, portable telemetry logic; board-specific integration, transport authentication, rendering and commissioning are not demonstrated. See [firmware prototype](firmware/README.md), [physical qualification plan](docs/PHYSICAL_QUALIFICATION.md), and [release controls](release/RELEASE-GATES.md).
 
 ## Roadmap
 
